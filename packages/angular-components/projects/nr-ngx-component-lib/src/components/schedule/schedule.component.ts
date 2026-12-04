@@ -197,7 +197,7 @@ export class ScheduleComponent extends RowListBase<{},ScheduleRow> implements On
                 isFirst: d.date() == 1,
                 isWeekend: d.day() == 0 || d.day() == 6,
                 isToday: d.isSame( today, 'day' ),
-                isHighlight: d.isSame( this.highlightDate, 'day' )
+                isHighlight: this.highlightDate ? d.isSame( this.highlightDate, 'day' ) : false
             }
         } )
 
